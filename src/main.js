@@ -3,7 +3,7 @@ import * as pdfjsLib from 'pdfjs-dist';
 import { isCardDue, getDueCards, scheduleCardReview } from './scheduler.js';
 import { createSuralCloudClient } from './cloud.js';
 import { encryptStudySnapshot, decryptStudySnapshot } from './backup-crypto.js';
-
+import { registerDailyReminderOpenHandler } from './reminders.js';
 pdfjsLib.GlobalWorkerOptions.workerSrc = new URL('pdfjs-dist/build/pdf.worker.mjs', import.meta.url).toString();
 
 const KEY = 'sural.v1';
